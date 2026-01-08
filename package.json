@@ -1,0 +1,26 @@
+{
+  "name": "library-management",
+  "version": "1.0.0",
+  "description": "This is a library managment API Backend for the managment of users and the books\r # Routes and the Endpoints\r ### /users\r GET: Get all the list of users in the system\r POST: Create/Register a new user",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gyanwiii/Library-Management-System.git"
+  },
+  "author": "Gyanwi Gupta",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gyanwiii/Library-Management-System/issues"
+  },
+  "homepage": "https://github.com/gyanwiii/Library-Management-System#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
