@@ -45,3 +45,17 @@ npm i nodemon --save-dev
 npm run dev
 
 To restore node modules and package.json ---> npm install or npm i
+
+npm i mongoose
+npm install mpngodb
+
+mongodb+srv://<username>:<password>>@cluster0.7rwz6kv.mongodb.net/?appName=Cluster0
+
+npm i dotenv
+
+## MVC Architecture
+    >> M:Model(Structure of our MongoDb)
+    >> V:View(Frontend)
+    >> C:Controllers(Brain/Logic of a route)
+
+### DTO(Data Transfer Object)
